@@ -1,0 +1,253 @@
+/* ============================= */
+/* ===== RESET GLOBAL ===== */
+/* ============================= */
+
+/* Remove espaçamentos padrão do navegador
+   e facilita controle de tamanho dos elementos */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    /* evita bugs de tamanho */
+    font-family: Arial, Helvetica, sans-serif;
+    /* fonte padrão */
+}
+
+/* ============================= */
+/* ===== BODY GLOBAL ===== */
+/* ============================= */
+
+/* Configuração geral do body
+   funciona para ambas as páginas */
+body {
+    display: flex;
+    /* facilita centralização */
+}
+
+/* ============================= */
+/* ===== LOGIN PAGE ===== */
+/* ============================= */
+
+/* Container geral da tela de login */
+.container {
+    width: 100%;
+    height: 100vh;
+    /* ocupa a tela inteira */
+    display: flex;
+}
+
+/* Caixa principal (fundo vermelho) */
+.caixaprincipal {
+    background-color: rgb(124, 0, 0);
+    /* fundo */
+    width: 100vw;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    /* organiza em coluna */
+    justify-content: center;
+    /* centraliza vertical */
+    align-items: center;
+    /* centraliza horizontal */
+}
+
+/* Caixa branca onde fica o login */
+.caixalogin {
+    background-color: white;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 50px 105px;
+    /* espaço interno */
+    border-radius: 50px;
+    /* bordas arredondadas */
+}
+
+/* Título do login */
+.caixalogin h1 {
+    color: black;
+    font-size: 38px;
+    margin-bottom: 80px;
+    padding-top: 5px;
+}
+
+/* Labels do formulário */
+.caixalogin label {
+    color: black;
+}
+
+/* Input de e-mail */
+.i1 {
+    padding: 10px;
+    padding-right: 100px;
+
+    border: none;
+    background-color: rgb(230, 230, 230);
+    border-radius: 6px;
+    margin-top: 3px;
+}
+
+/* Input de senha */
+.i2 {
+    padding: 10px;
+    padding-right: 100px;
+
+    border: none;
+    background-color: rgb(230, 230, 230);
+    border-radius: 6px;
+    margin-top: 3px;
+}
+
+/* Botão do login */
+.caixalogin button {
+    color: white;
+    border: none;
+    background-color: rgb(5, 110, 155);
+
+    padding: 10px 30px;
+    margin-top: 20px;
+    margin-bottom: 8px;
+
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* Texto abaixo do botão */
+.caixalogin p {
+    color: black;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/* Link da recuperação de senha */
+.caixalogin a {
+    text-decoration: none;
+    color: black;
+    background-color: rgb(185, 221, 4);
+    padding: 2px;
+    border-radius: 5px;
+    font-weight: 500;
+}
+
+/* ============================= */
+/* ===== RECOVER PASSWORD PAGE ===== */
+/* ============================= */
+
+/* Container principal da página de recuperação */
+.main {
+    width: 100vw;
+    height: 100vh;
+    background-color: #7C0000;
+
+    display: flex;
+}
+
+/* Área central onde fica o conteúdo */
+.back {
+    width: 100vw;
+    height: 100vh;
+
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Caixa verde de recuperação */
+.caixarecover {
+    background-color: rgb(172, 187, 3);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 70px;
+    border-radius: 25px;
+}
+
+/* Título da recuperação */
+
+.caixarecover h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 30px;
+
+
+}
+
+/* Texto explicativo */
+.caixarecover p {
+    color: white;
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/* Input de e-mail da recuperação */
+.iemail {
+    background-color: rgb(214, 214, 214);
+    margin-bottom: 15px;
+    padding: 26px 46px;
+    border: none;
+    font-size: 2vh;
+
+    border-radius: 10px;
+
+}
+
+
+
+.divmeio {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+    gap: 10px;
+
+}
+
+
+
+/* Botão "send code" */
+.btn {
+    margin-bottom: 15px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 15px;
+    background-color: rgb(62, 62, 255);
+    color: white;
+}
+
+
+/* Campo para digitar o código */
+.cd {
+    border: none;
+    border-radius: 10px;
+
+    padding: 25px;
+    background-color: rgb(255, 255, 255);
+    border: none;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.cf {
+    color: white;
+
+    padding: 15px;
+    background-color: rgb(62, 62, 255);
+    border-radius: 10px;
+    border: none;
+}
