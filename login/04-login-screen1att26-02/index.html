@@ -31,8 +31,13 @@
 
 
           <div class="meio">
-            <input type="email" placeholder="Email">
-            <input type="password" placeholder="Senha">
+            <input id="username" type="email" placeholder="Email">
+
+            <p id="erro-user" class="Required">* Campo Obrigatorio !</p>
+
+            <input id="password" type="password" placeholder="Senha">
+
+            <p id="erroPass" class="Required">* Campo Obrigatorio !</p>
 
             <div class="esqueceu">
 
@@ -43,7 +48,7 @@
               <a href="#">Esqueceu a senha ?</a>
             </div>
 
-            <button type="submit">Entrar</button>
+            <button onclick="login()" type="submit">Entrar</button>
 
           </div>
         </form>
@@ -62,6 +67,8 @@
       </div>
     </section>
   </main>
+
+  <script src="script.js"></script>
 
 </body>
 

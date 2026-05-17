@@ -99,6 +99,12 @@ section {
   border: none;
   border-radius: 10px;
   color: white;
+  cursor: pointer;
+
+}
+button:hover{
+  background-color: #63737E;
+  transition: 0.3s;
 }
 
 .esqueceu {
@@ -158,4 +164,11 @@ section {
 
 a {
   color: #73B9E9;
+}
+.Required{
+  color: red;
+  font-size: 0.7rem;
+  margin-top: 0.5px;
+  margin-bottom: 0.5px;
+  display: none;
 }
